@@ -6,16 +6,18 @@ Welcome to my Codeforces competitive programming repository! This repo contains 
 
 This repository showcases my journey in competitive programming, featuring solutions to algorithmic problems from Codeforces. Each solution is written in C++ and focuses on efficiency, readability, and correctness.
 
-## 🚀 Current Problems
+## 🚀 Problems Solved
 
-### Codeforces Round 1053 (Div. 2)
-- **Problem C: Incremental Stay** 
-  - **Difficulty:** Division 2, Problem C
-  - **Time Limit:** 2000ms
+- **Problem A: United We Stand** ✅
+  - **Difficulty:** Division 2, Problem A
+  - **Time Limit:** 1000ms
   - **Memory Limit:** 256MB
-  - **Status:** In Progress
-  - **File:** `C_Incremental_Stay.cpp`
-  - **Problem Link:** [Codeforces Problem 2151C](https://codeforces.com/problemset/problem/2151/C)
+  - **Status:** Completed
+  - **File:** `A_United_We_Stand.cpp`
+  - **Problem Link:** [Codeforces Problem 1859A](https://codeforces.com/problemset/problem/1859/A)
+  - **Approach:** Array manipulation with max element separation
+  - **Time Complexity:** O(n)
+
 
 ## 🛠️ Setup & Tools
 
@@ -30,9 +32,13 @@ This repository uses the following tools for efficient competitive programming:
 
 ```
 ├── README.md                    # This file
-├── C_Incremental_Stay.cpp      # Solution for Problem C from Round 1053
-└── .cph/                       # Competitive Programming Helper files
-    └── *.prob                  # Problem configurations and test cases
+├── A_United_We_Stand.cpp       # Solution for Problem A from Round 892 ✅
+├── A_United_We_Stand.bin       # Compiled binary
+├── C_Incremental_Stay.cpp      # Solution for Problem C from Round 1053 (In Progress)
+├── .cph/                       # Competitive Programming Helper files
+│   └── *.prob                  # Problem configurations and test cases
+├── .vscode/                    # VS Code configuration
+└── .git/                       # Git repository files
 ```
 
 ## 🎯 Goals
@@ -44,11 +50,17 @@ This repository uses the following tools for efficient competitive programming:
 
 ## 📊 Problem Categories
 
-As I solve more problems, I'll organize them by:
-- **Data Structures:** Arrays, Trees, Graphs, etc.
-- **Algorithms:** Sorting, Searching, Dynamic Programming, etc.
-- **Mathematics:** Number Theory, Combinatorics, etc.
-- **String Processing:** Pattern Matching, Parsing, etc.
+### Completed Problems
+- **Array Manipulation:** A. United We Stand (✅)
+
+### In Progress
+- **Advanced Algorithms:** C. Incremental Stay (🔄)
+
+### Planned Categories
+- **Data Structures:** Trees, Graphs, Heaps
+- **Algorithms:** Dynamic Programming, Greedy, Two Pointers
+- **Mathematics:** Number Theory, Combinatorics
+- **String Processing:** Pattern Matching, Parsing
 
 ## 🔧 How to Use
 
@@ -59,9 +71,17 @@ As I solve more problems, I'll organize them by:
 
 ## 📈 Progress Tracking
 
-- **Problems Solved:** 1 (In Progress)
-- **Current Focus:** Codeforces Round 1053 (Div. 2)
-- **Next Goal:** Complete current contest problems
+- **Problems Solved:** 1 ✅
+- **Problems In Progress:** 1 🔄
+- **Total Problems:** 2
+- **Languages Used:** C++
+- **Current Focus:** Mixed difficulty problems (Div. 2A and Div. 2C)
+- **Next Goal:** Complete C. Incremental Stay and tackle more problems
+
+### Recent Achievements
+- ✅ **A. United We Stand** - First problem completed! 
+  - Learned array manipulation and max element separation techniques
+  - Time Complexity: O(n)
 
 ## 🤝 Contributing
 
